@@ -12,6 +12,9 @@ while True:
     for i in range(2, int((float(number)**0.5)+1)):
         if bool(massive[i]):
             for j in range(i**2, number+1, i):
+                print(j)
                 massive[j] = 0 
+                
     res = [prosto for prosto, other in enumerate(massive) if other == 1]
     print(res)
+   
